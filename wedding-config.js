@@ -8,7 +8,7 @@ const WEDDING = {
 
   weddingDateTime: "2027-03-14T19:00:00+05:30",
   dateDisplay: "Sunday, 14 March 2027",
-  mainTime: "7:00 PM onwards",
+  mainTime: "1:00 PM onwards",
 
   invitationMessage:
     "Two hearts, two families, and one beautiful journey. We would be honoured to have you with us as we begin our forever.",
@@ -25,7 +25,7 @@ const WEDDING = {
       icon: "💍",
       name: "Wedding",
       date: "Sunday, 14 March 2027",
-      time: "7:00 PM onwards",
+      time: "1:00 PM onwards",
       description: "Join us as we celebrate the beginning of our forever."
     }
   ],
