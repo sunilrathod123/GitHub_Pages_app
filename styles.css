@@ -379,4 +379,126 @@ body {
 }
 
 .footer span {
-  font: 10
+  font: 10px "DM Sans", sans-serif;
+  letter-spacing: 2px;
+}
+
+/* WhatsApp Floating Share Button */
+
+.whatsapp-float {
+  position: fixed !important;
+  right: 20px !important;
+  bottom: 20px !important;
+
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px !important;
+  min-height: 46px !important;
+
+  background: #25D366 !important;
+  border-radius: 50% !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  overflow: hidden !important;
+
+  z-index: 99999 !important;
+
+  text-decoration: none !important;
+
+  box-shadow: 0 3px 12px rgba(0,0,0,0.20);
+
+  transition: transform 0.2s ease;
+}
+
+.whatsapp-float img {
+  width: 23px !important;
+  height: 23px !important;
+
+  min-width: 23px !important;
+  min-height: 23px !important;
+
+  max-width: 23px !important;
+  max-height: 23px !important;
+
+  display: block !important;
+  object-fit: contain !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.08);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 700px) {
+
+  .page-shell {
+    width: min(100% - 18px, 1040px);
+    margin-top: 9px;
+  }
+
+  .hero {
+    min-height: 570px;
+    border-radius: 16px;
+  }
+
+  .hero-content {
+    padding: 48px 17px;
+  }
+
+  .hero-message {
+    font-size: 20px;
+  }
+
+  .hero-date {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .paper-card {
+    padding: 28px 17px;
+  }
+
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .slideshow img {
+    height: 68vw;
+    min-height: 280px;
+  }
+
+  /* WhatsApp Mobile Button */
+
+  .whatsapp-float {
+    right: 15px !important;
+    bottom: 15px !important;
+
+    width: 42px !important;
+    height: 42px !important;
+
+    min-width: 42px !important;
+    min-height: 42px !important;
+  }
+
+  .whatsapp-float img {
+    width: 21px !important;
+    height: 21px !important;
+
+    min-width: 21px !important;
+    min-height: 21px !important;
+
+    max-width: 21px !important;
+    max-height: 21px !important;
+  }
+
+}
+```
