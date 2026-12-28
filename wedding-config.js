@@ -4,7 +4,7 @@
 */
 const WEDDING = {
   groomName: "Sunil",
-  brideName: "Bhagyshri",
+  brideName: "Bhagyashri",
 
   weddingDateTime: "2027-03-14T19:00:00+05:30",
   dateDisplay: "Sunday, 14 March 2027",
@@ -38,5 +38,5 @@ const WEDDING = {
   familySignature: "With blessings from our families",
 
   // Photos are loaded from assets/photo/photos.json.
-  galleryManifest: "assets/photo/photos.json"
+  galleryManifest: "assets/photos.json"
 };
