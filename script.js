@@ -56,7 +56,7 @@
       const photos = Array.isArray(manifest) ? manifest : (manifest.photos || []);
       const validPhotos = photos
         .filter(item => typeof item === "string" && item.trim())
-        .map(item => item.startsWith("assets/") ? item : `assets/photo/${item}`);
+        .map(item => item.startsWith("assets/") ? item : `assets/${item}`);
 
       if (!validPhotos.length) return;
 
