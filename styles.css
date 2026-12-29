@@ -320,7 +320,7 @@ body {
 .slideshow img {
   display: block;
   width: 100%;
-  height: min(65vw, 580px);
+  height: min(65vw, 650px);
   min-height: 300px;
   object-fit: cover;
   object-position: center;
@@ -451,7 +451,7 @@ body {
 
   .slideshow img {
     height: 68vw;
-    min-height: 280px;
+    min-height: 300px;
   }
 
   .footer-bottom {
